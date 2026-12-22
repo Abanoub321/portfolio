@@ -1,6 +1,6 @@
 ---
 import projectImage from '@assets/images/project.png';
-import { Image } from '@astrojs/image/components';
+import { Image } from 'astro:assets';
 import Tags from '@components/ui/Tags.astro';
 interface Props {
 	url?: string;
@@ -24,7 +24,6 @@ const { url = '#', alt = 'Project image', description = 'Project Description', t
 				<Image
 					src={projectImage}
 					alt={alt}
-					aspectRatio="4:4"
 					format="png"
 					width={400}
 					height={400}
