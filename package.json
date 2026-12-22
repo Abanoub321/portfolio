@@ -10,21 +10,26 @@
 		"astro": "astro",
 		"test": "playwright test"
 	},
+	"engines": {
+		"node": ">=22.23.4"
+	},
 	"dependencies": {
-		"@astrojs/image": "^0.16.7",
-		"@astrojs/mdx": "^0.19.1",
-		"@astrojs/tailwind": "^3.1.1",
-		"@astrojs/ts-plugin": "^0.4.4",
-		"astro": "^2.3.4",
-		"astro-icon": "^0.8.0",
-		"astro-navbar": "^1.2.0",
-		"astro-seo": "^0.7.2",
-		"tailwindcss": "^3.0.24"
+		"@astrojs/mdx": "^8.2.1",
+		"@astrojs/ts-plugin": "^1.11.1",
+		"@iconify-json/ic": "^1.2.4",
+		"@iconify-json/simple-icons": "^1.2.107",
+		"astro": "^7.5.3",
+		"astro-icon": "^1.2.0",
+		"astro-navbar": "^2.4.0",
+		"astro-seo": "^1.2.0",
+		"tailwindcss": "^3.4.19"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.33.0",
-		"prettier": "^2.8.8",
-		"prettier-plugin-astro": "^0.8.0",
-		"prettier-plugin-tailwindcss": "^0.2.8"
+		"@playwright/test": "^1.66.1",
+		"autoprefixer": "^10.7.1",
+		"postcss": "^8.5.35",
+		"prettier": "^3.10.3",
+		"prettier-plugin-astro": "^1.1.2",
+		"prettier-plugin-tailwindcss": "^0.6.14"
 	}
 }
